@@ -13,7 +13,14 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "noImplicitReturns": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@voxelize/core": ["../../packages/core/src/index.ts"],
+      "@voxelize/core/styles.css": ["../../packages/core/src/styles.css"],
+      "@voxelize/aabb": ["../../packages/aabb/src/index.ts"]
+    },
+    "types": ["vite/client", "vitest"]
   },
   "include": ["src"]
 }

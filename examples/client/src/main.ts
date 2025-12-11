@@ -6,6 +6,13 @@ import * as THREE from "three";
 
 import "@voxelize/core/styles.css"; //? For official use, you should do `@voxelize/core/styles.css` instead.
 
+import { calculate } from "./utils/calculate";
+
+
+// Võid hiljem testida:
+console.log("Sum:", calculate(5, 10));
+
+
 const canvas = document.getElementById("main") as HTMLCanvasElement;
 
 /* -------------------------------------------------------------------------- */
@@ -972,7 +979,6 @@ const update = () => {
   debug.update();
 };
 
-let frame: any;
 let isFocused = true;
 
 const composer = new EffectComposer(renderer);
@@ -983,7 +989,7 @@ overlayEffect.addOverlay("water", new THREE.Color("#5F9DF7"), 0.001);
 composer.addPass(new EffectPass(camera, new SMAAEffect({}), overlayEffect));
 
 const animate = () => {
-  frame = requestAnimationFrame(animate);
+  requestAnimationFrame(animate);
   if (isFocused) update();
   composer.render();
   renderer.clearDepth();
