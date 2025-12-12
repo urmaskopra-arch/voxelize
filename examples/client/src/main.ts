@@ -9,6 +9,12 @@ import "@voxelize/core/styles.css"; //? For official use, you should do `@voxeli
 import { calculate } from "./utils/calculate";
 
 
+// Lisa siia oma funktsioon:
+function calculate(a: number, b: number): number {
+  return a + b;
+}
+
+
 // Võid hiljem testida:
 console.log("Sum:", calculate(5, 10));
 
